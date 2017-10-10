@@ -1,0 +1,1 @@
+All API account must be set in separate files in a **json** format. How keys must be used must be written in a README.md.
